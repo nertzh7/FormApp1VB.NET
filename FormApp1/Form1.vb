@@ -4,7 +4,13 @@
     End Sub
 
     Private Sub Button1_Click(sender As Object, e As EventArgs) Handles Button1.Click
-        MessageBox.Show("Welcome " & TextBox1.Text & " from " & TextBox2.Text & " to VB NET", "Message: Hello User!")
+        Dim userName As String = TextBox1.Text
+        Dim origin As String = TextBox2.Text
+        Dim welcomeMsg As String = $"Welcome {userName} from {origin} to VB NET"
+
+        ' Show welcome form
+        Dim welcomeForm As New Form2(welcomeMsg)
+        welcomeForm.ShowDialog()
     End Sub
 
     Private Sub Label1_Click(sender As Object, e As EventArgs) Handles Label1.Click
@@ -13,5 +19,13 @@
 
     Private Sub Button2_Click(sender As Object, e As EventArgs) Handles Button2.Click
         Me.Close()
+    End Sub
+
+    Private Sub Label3_Click(sender As Object, e As EventArgs) Handles Label3.Click
+
+    End Sub
+
+    Private Sub TextBox1_TextChanged(sender As Object, e As EventArgs) Handles TextBox1.TextChanged
+
     End Sub
 End Class
