@@ -6,7 +6,7 @@
     Private Sub Button1_Click(sender As Object, e As EventArgs) Handles Button1.Click
         Dim userName As String = TextBox1.Text
         Dim origin As String = TextBox2.Text
-        Dim welcomeMsg As String = $"Welcome {userName} to Netflix"
+        Dim welcomeMsg As String = $"Welcome {userName} from {origin} to VB NET"
 
         ' Show welcome form
         Dim welcomeForm As New Form2(welcomeMsg)
