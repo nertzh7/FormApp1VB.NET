@@ -35,7 +35,7 @@ Partial Class Form1
         Me.Button1.BackColor = System.Drawing.SystemColors.ActiveCaption
         Me.Button1.Cursor = System.Windows.Forms.Cursors.Hand
         Me.Button1.ForeColor = System.Drawing.SystemColors.ControlText
-        Me.Button1.Location = New System.Drawing.Point(439, 412)
+        Me.Button1.Location = New System.Drawing.Point(245, 351)
         Me.Button1.Name = "Button1"
         Me.Button1.Size = New System.Drawing.Size(92, 41)
         Me.Button1.TabIndex = 0
@@ -46,7 +46,7 @@ Partial Class Form1
         '
         Me.Button2.BackColor = System.Drawing.Color.Crimson
         Me.Button2.ForeColor = System.Drawing.Color.Cornsilk
-        Me.Button2.Location = New System.Drawing.Point(702, 412)
+        Me.Button2.Location = New System.Drawing.Point(508, 351)
         Me.Button2.Name = "Button2"
         Me.Button2.Size = New System.Drawing.Size(92, 41)
         Me.Button2.TabIndex = 1
@@ -55,14 +55,14 @@ Partial Class Form1
         '
         'TextBox1
         '
-        Me.TextBox1.Location = New System.Drawing.Point(439, 146)
+        Me.TextBox1.Location = New System.Drawing.Point(245, 85)
         Me.TextBox1.Name = "TextBox1"
         Me.TextBox1.Size = New System.Drawing.Size(304, 20)
         Me.TextBox1.TabIndex = 2
         '
         'TextBox2
         '
-        Me.TextBox2.Location = New System.Drawing.Point(439, 199)
+        Me.TextBox2.Location = New System.Drawing.Point(245, 138)
         Me.TextBox2.Name = "TextBox2"
         Me.TextBox2.Size = New System.Drawing.Size(304, 20)
         Me.TextBox2.TabIndex = 3
@@ -70,7 +70,7 @@ Partial Class Form1
         'Label1
         '
         Me.Label1.AutoSize = True
-        Me.Label1.Location = New System.Drawing.Point(436, 130)
+        Me.Label1.Location = New System.Drawing.Point(242, 69)
         Me.Label1.Name = "Label1"
         Me.Label1.Size = New System.Drawing.Size(88, 13)
         Me.Label1.TabIndex = 4
@@ -79,7 +79,7 @@ Partial Class Form1
         'Label2
         '
         Me.Label2.AutoSize = True
-        Me.Label2.Location = New System.Drawing.Point(436, 183)
+        Me.Label2.Location = New System.Drawing.Point(242, 122)
         Me.Label2.Name = "Label2"
         Me.Label2.Size = New System.Drawing.Size(39, 13)
         Me.Label2.TabIndex = 5
@@ -90,7 +90,7 @@ Partial Class Form1
         Me.AutoScaleDimensions = New System.Drawing.SizeF(6.0!, 13.0!)
         Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
         Me.BackColor = System.Drawing.Color.Coral
-        Me.ClientSize = New System.Drawing.Size(1288, 670)
+        Me.ClientSize = New System.Drawing.Size(822, 527)
         Me.Controls.Add(Me.Label2)
         Me.Controls.Add(Me.Label1)
         Me.Controls.Add(Me.TextBox2)
